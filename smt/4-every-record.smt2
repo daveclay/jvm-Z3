@@ -1,0 +1,17 @@
+; a formula about every record: a rule creates a Return for a Fill that had none;
+; can that Fill still be Uncollected (not collected and no Return for it) afterwards?
+(push)
+(declare-sort Fill 0)
+(declare-sort Return 0)
+(declare-fun fillOf (Return) Fill)
+(declare-fun existsBefore (Return) Bool)
+(declare-fun existsAfter (Return) Bool)
+(declare-const thisFill Fill)
+(declare-const created Return)
+(assert (forall ((r Return)) (=> (existsBefore r) (not (= (fillOf r) thisFill)))))
+(assert (not (existsBefore created)))
+(assert (= (fillOf created) thisFill))
+(assert (forall ((r Return)) (= (existsAfter r) (or (existsBefore r) (= r created)))))
+(assert (forall ((r Return)) (=> (existsAfter r) (not (= (fillOf r) thisFill)))))
+(check-sat)
+(pop)

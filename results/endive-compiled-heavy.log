@@ -1,0 +1,15 @@
+    3938 ms  parsed the file
+imports the host does not provide, replaced by a stub that fails when called: 1
+Warning: using interpreted mode for WASM function index: 1084
+Warning: using interpreted mode for WASM function index: 6373
+Warning: using interpreted mode for WASM function index: 9099
+Warning: using interpreted mode for WASM function index: 11360
+   33614 ms  instantiated with the compiled machine
+       2 ms  ran _initialize
+   19198 ms  5-queens.smt2 run 1 answered [sat]
+   10852 ms  5-queens.smt2 run 2 answered [sat]
+   11092 ms  5-queens.smt2 run 3 answered [sat]
+  101545 ms  6-pigeonhole.smt2 run 1 answered [unsat]
+   71077 ms  6-pigeonhole.smt2 run 2 answered [unsat]
+   53026 ms  6-pigeonhole.smt2 run 3 answered [unsat]
+exit=0

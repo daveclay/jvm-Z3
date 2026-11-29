@@ -1,0 +1,8 @@
+    3749 ms  parsed the file
+imports the host does not provide, replaced by a stub that fails when called: 1
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+	at org.objectweb.asm.Frame.merge(Frame.java:1280)
+	at org.objectweb.asm.Frame.merge(Frame.java:1255)
+	at org.objectweb.asm.MethodWriter.computeAllFrames(MethodWriter.java:1612)
+	at org.objectweb.asm.MethodWriter.visitMaxs(MethodWriter.java:1548)
+	at org.objectweb.asm.MethodVisitor.visitMaxs(MethodVisitor.java:787)

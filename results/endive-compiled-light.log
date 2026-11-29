@@ -1,0 +1,21 @@
+    3629 ms  parsed the file
+imports the host does not provide, replaced by a stub that fails when called: 1
+Warning: using interpreted mode for WASM function index: 1084
+Warning: using interpreted mode for WASM function index: 6373
+Warning: using interpreted mode for WASM function index: 9099
+Warning: using interpreted mode for WASM function index: 11360
+   31561 ms  instantiated with the compiled machine
+       2 ms  ran _initialize
+      42 ms  1-exclusive-comparisons.smt2 run 1 answered [unsat]
+       1 ms  1-exclusive-comparisons.smt2 run 2 answered [unsat]
+       1 ms  1-exclusive-comparisons.smt2 run 3 answered [unsat]
+      10 ms  2-overlapping-comparisons.smt2 run 1 answered [sat | ( |   (define-fun amount () Int |     101) | )]
+       5 ms  2-overlapping-comparisons.smt2 run 2 answered [sat | ( |   (define-fun amount () Int |     101) | )]
+       6 ms  2-overlapping-comparisons.smt2 run 3 answered [sat | ( |   (define-fun amount () Int |     101) | )]
+       1 ms  3-guard-field-absent.smt2 run 1 answered [unsat]
+       1 ms  3-guard-field-absent.smt2 run 2 answered [unsat]
+       1 ms  3-guard-field-absent.smt2 run 3 answered [unsat]
+      32 ms  4-every-record.smt2 run 1 answered [unsat]
+       9 ms  4-every-record.smt2 run 2 answered [unsat]
+       5 ms  4-every-record.smt2 run 3 answered [unsat]
+exit=0

@@ -1,0 +1,11 @@
+; survey file 27: appliedOn was absent, the body sets it to now; can it still be absent afterwards?
+(push)
+(declare-datatypes ((OptionalDateTime 0)) (((none) (some (value Int)))))
+(declare-const appliedOnBefore OptionalDateTime)
+(declare-const appliedOnAfter OptionalDateTime)
+(declare-const now Int)
+(assert (= appliedOnBefore none))
+(assert (= appliedOnAfter (some now)))
+(assert (= appliedOnAfter none))
+(check-sat)
+(pop)

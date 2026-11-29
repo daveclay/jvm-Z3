@@ -1,0 +1,6 @@
+    5566 ms  parsed the file
+the file imports its memory: 32768 pages of 64 KiB at start, 32768 at most, shared between threads: true
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 32767 out of bounds for length 32767
+	at com.dylibso.chicory.runtime.ByteArrayMemory.<init>(ByteArrayMemory.java:88)
+	at trial.Trial.instantiate(Trial.java:81)
+	at trial.Trial.main(Trial.java:40)

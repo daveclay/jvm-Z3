@@ -1,0 +1,19 @@
+26 ms  compiled and initialized
+24 ms  1-exclusive-comparisons.smt2 run 1 unsat
+0 ms  1-exclusive-comparisons.smt2 run 2 unsat
+0 ms  1-exclusive-comparisons.smt2 run 3 unsat
+15 ms  2-overlapping-comparisons.smt2 run 1 sat
+0 ms  2-overlapping-comparisons.smt2 run 2 sat
+1 ms  2-overlapping-comparisons.smt2 run 3 sat
+2 ms  3-guard-field-absent.smt2 run 1 unsat
+0 ms  3-guard-field-absent.smt2 run 2 unsat
+0 ms  3-guard-field-absent.smt2 run 3 unsat
+8 ms  4-every-record.smt2 run 1 unsat
+0 ms  4-every-record.smt2 run 2 unsat
+0 ms  4-every-record.smt2 run 3 unsat
+942 ms  5-queens.smt2 run 1 sat
+253 ms  5-queens.smt2 run 2 sat
+131 ms  5-queens.smt2 run 3 sat
+5828 ms  6-pigeonhole.smt2 run 1 unsat
+5998 ms  6-pigeonhole.smt2 run 2 unsat
+6282 ms  6-pigeonhole.smt2 run 3 unsat

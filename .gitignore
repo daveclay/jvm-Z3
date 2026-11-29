@@ -1,0 +1,7 @@
+wasm/
+build/z3/
+build/*.o
+build/*.wasm
+**/build/classes/
+**/.gradle/
+**/build/tmp/
